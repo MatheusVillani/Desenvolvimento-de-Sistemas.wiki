@@ -1,0 +1,23 @@
+### 1. Problema ou oportunidade percebida;
+   O problema percebido foi o falta de comunicação empresarial, tanto entre seus funcionários quanto com os clientes. A falta de comunicação proporciona o não alinhamento de atividade, diminuindo a produtividade, e sem a obtenção  do retorno, informando os pontos negativos e positivo do produto (feedback) , o que é essencial em uma empresa.
+
+### 2. A razão ou justificativa para esta demanda;
+   Com o aumento da comunicação entre os funcionários eles se mantêm informados sobre a real situação da empresa, proporcionando um trabalho mais efetivo, aumentando a produtividade, relembrando do plano de ação. Reuniões entre grupos de um projeto é de extrema importância, coletando os feedbacks de seus funcionários e demais problemas do produto e a comunicação com os clientes contribui com a transparência da empresa no mercado. 
+
+### 3. A descrição sucinta do produto de software que será produzido;
+   Será produzido uma ferramenta de comunicação para a troca de informações rotineiras, e se houver questões que não podem ser resolvidas de forma rápida uma sessão de videochamada resolverá tal problema e a integração das diferentes áreas da empresa será possível a todo momento de forma online
+	
+
+### 4. Identifique os clientes, usuários e demais envolvidos/impactados com o produto;
+   Clientes:
+Seus clientes são identificados como empresas, escolas, fabricas etc. Resumindo basicamente em grandes empresas ou grandes comunidades. Tendo que irão comprar o software afim de aprimorar suas possibilidades de ação buscando uma maior amplitude no seu uso.
+   Usuários:
+Seus usuários serão todos aqueles que trabalham ou participam dos estabelecimentos citados (estudantes, empresários, trabalhadores etc.) que usam essa ferramenta como meio de reuniões a fim de facilitar e agilizar esse processo de comunicação com diversos setores ou na realização de palestras.
+
+### 5. Descreva, em linhas gerais, quais as principais etapas necessárias para construir este produto;
+   Uma das etapas mais principais etapas para criação desse software provavelmente foi na modelagem de sistemas, já que era necessário considerar diversas perspectivas diferentes e complementares, além de ser necessário gerenciar sua complexidade e tentar reduzir seus custos ao máximo.
+Outra etapa é a de atualização já que com o avanço da tecnologia sempre vai surgindo cada vez mais demanda no mercado exigindo que o produto sempre seja o melhor possível.
+
+### 6. Descreva quais recursos a equipe dispõe para este desenvolvimento;
+   A equipe dispõe de linguagens de programação relacionadas a banco de dados como Java e relacionadas mais aos usuários como HTML e CSS, além de um escopo do projeto para que o caminho das metas sejam todas alcançadas planejadas já em antemão. 
+
