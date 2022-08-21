@@ -1,11 +1,11 @@
 ### 1. Problema ou oportunidade percebida;
-   O problema percebido foi o falta de comunicação empresarial, tanto entre seus funcionários quanto com os clientes. A falta de comunicação proporciona o não alinhamento de atividade, diminuindo a produtividade, e sem a obtenção  do retorno, informando os pontos negativos e positivo do produto (feedback) , o que é essencial em uma empresa.
+   O problema percebido foi a falta de comunicação empresarial, tanto entre seus funcionários quanto com os clientes. A falta de comunicação proporciona o não alinhamento da atividade, diminuindo a produtividade, e sem a obtenção do retorno, informando os pontos negativos e positivos do produto (feedback), o que é essencial em uma empresa.
 
 ### 2. A razão ou justificativa para esta demanda;
    Com o aumento da comunicação entre os funcionários eles se mantêm informados sobre a real situação da empresa, proporcionando um trabalho mais efetivo, aumentando a produtividade, relembrando do plano de ação. Reuniões entre grupos de um projeto é de extrema importância, coletando os feedbacks de seus funcionários e demais problemas do produto e a comunicação com os clientes contribui com a transparência da empresa no mercado. 
 
 ### 3. A descrição sucinta do produto de software que será produzido;
-   Será produzido uma ferramenta de comunicação para a troca de informações rotineiras, e se houver questões que não podem ser resolvidas de forma rápida uma sessão de videochamada resolverá tal problema e a integração das diferentes áreas da empresa será possível a todo momento de forma online
+   Será produzido uma ferramenta de comunicação para a troca de informações rotineiras, e se houver questões que não podem ser resolvidas de forma rápida uma sessão de videochamada resolverá tal problema, e a integração das diferentes áreas da empresa será possível a todo momento de forma online.
 	
 
 ### 4. Identifique os clientes, usuários e demais envolvidos/impactados com o produto;
