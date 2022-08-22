@@ -19,5 +19,16 @@ Seus usuários serão todos aqueles que trabalham ou participam dos estabelecime
 Outra etapa é a de atualização já que com o avanço da tecnologia sempre vai surgindo cada vez mais demanda no mercado exigindo que o produto sempre seja o melhor possível.
 
 ### 6. Descreva quais recursos a equipe dispõe para este desenvolvimento;
-   A equipe dispõe de linguagens de programação relacionadas a banco de dados como Java e relacionadas mais aos usuários como HTML e CSS, além de um escopo do projeto para que o caminho das metas sejam todas alcançadas planejadas já em antemão. 
+   A equipe dispõe de linguagens de programação relacionadas a banco de dados como Java e relacionadas mais aos usuários como HTML e CSS, além de um escopo do projeto para que o caminho das metas sejam todas alcançadas planejadas já em antemão.
 
+### 7. Identifique os principais critérios de de qualidade para o produto;
+
+
+
+Este tópico define o conjunto de requisitos de desempenho de rede para serviços do nosso programa e como você pode optar por usar a Internet ou por um servidor próprio para conectividade entre sua rede e o programa com base em sua avaliação da conectividade de rede.
+
+A qualidade da mídia em tempo real para: (áudio, vídeo e compartilhamento de aplicativos) sobre IP é muito impactada pela qualidade da conectividade de rede de ponta a ponta. Para obter o melhor desempenho de mídia ideal, é importante que você certifique-se de que há uma conexão de alta qualidade entre sua rede da empresa e o programa. A melhor maneira de fazer isso é configurar sua conectividade interna de rede e nuvem com base na capacidade da sua rede de acomodar o volume de tráfego de pico
+
+### 8. Avalie os riscos.
+
+Os riscos que mais podem acontecer no nosso programa é o vazamento de informações como: os links das salas para o bate papo e também informações como documentos trocados durante as conversas. 
