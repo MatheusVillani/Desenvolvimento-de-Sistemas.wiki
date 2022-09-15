@@ -32,3 +32,4 @@ A qualidade da mídia em tempo real para: (áudio, vídeo e compartilhamento de 
 ### 8. Avalie os riscos.
 
 Os riscos que mais podem acontecer no nosso programa é o vazamento de informações como: os links das salas para o bate papo e também informações como documentos trocados durante as conversas. 
+[atividadeDesenvolvimento.pdf](https://github.com/MatheusVillani/Desenvolvimento-de-Sistemas/files/9579174/atividadeDesenvolvimento.pdf)
