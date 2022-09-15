@@ -1,4 +1,4 @@
-![](file:///C:/Users/villa/Downloads/atividadeDS%20(5).pdf)### 1. Problema ou oportunidade percebida;
+### 1. Problema ou oportunidade percebida;
    O problema percebido foi a falta de comunicação empresarial, tanto entre seus funcionários quanto com os clientes. A falta de comunicação proporciona o não alinhamento da atividade, diminuindo a produtividade, e sem a obtenção do retorno, informando os pontos negativos e positivos do produto (feedback), o que é essencial em uma empresa.
 
 ### 2. A razão ou justificativa para esta demanda;
