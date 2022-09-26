@@ -39,3 +39,5 @@ Os riscos que mais podem acontecer no nosso programa é o vazamento de informaç
 
 ### Diagrama de Casos de Uso
 
+[DScasos_de_uso.pdf](https://github.com/MatheusVillani/Desenvolvimento-de-Sistemas/files/9650283/DScasos_de_uso.pdf)
+![DScasosDeUso](https://user-images.githubusercontent.com/106080390/192399541-319d5894-0a82-4a28-a72b-e821e3f5c6bb.JPG)
