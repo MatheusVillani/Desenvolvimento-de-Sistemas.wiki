@@ -36,3 +36,6 @@ Os riscos que mais podem acontecer no nosso programa é o vazamento de informaç
 ### Diagrama de Classe de Domínio
 
 [DiagramaClasseDeDomínio.pdf](https://github.com/MatheusVillani/Desenvolvimento-de-Sistemas/files/9579187/DiagramaClasseDeDominio.pdf)
+
+### Diagrama de Casos de Uso
+
