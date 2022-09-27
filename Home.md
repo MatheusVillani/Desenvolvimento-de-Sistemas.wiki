@@ -38,6 +38,9 @@ Os riscos que mais podem acontecer no nosso programa é o vazamento de informaç
 [DiagramaClasseDeDomínio.pdf](https://github.com/MatheusVillani/Desenvolvimento-de-Sistemas/files/9579187/DiagramaClasseDeDominio.pdf)
 
 ### Diagrama de Casos de Uso
+### Contexto
+Criaremos um sistema que tem como foco principal a comunicação entre os atores, sendo eles atuando no ambiente escolar onde a escola deseja utilizar tal sistema para melhora na comunicação (agilidade e facilidade de acesso) e troca de informação.
+O aluno e o professor precisam se cadastrar para que possam ter acesso a ele, onde será realizada as aulas onlines, além de que o aluno pode perguntar ao professor suas dúvidas, podendo serem públicas em uma aba do sistema. O professor deve disponibilizar suas aulas e conteúdos além de que precisam atender aos pais tanto por meio de mensagens quanto por meio de chamadas. A organização escolar precisa publicar quais matérias/palestras irão ocorrem durante cada dia, além de disponibilizar as faltas e notas feitas pelos alunos onde podem ser acessadas pelos pais. Os pais também devem conseguir solicitar um meio de atendimento pelo sistema, além de que todos os atores têm acesso sobre participar de uma reunião para tirar dúvidas.
 
-[DScasos_de_uso.pdf](https://github.com/MatheusVillani/Desenvolvimento-de-Sistemas/files/9650283/DScasos_de_uso.pdf)
 
+[DiagramaCasosDeUso (2).pdf](https://github.com/MatheusVillani/Desenvolvimento-de-Sistemas/files/9650372/DiagramaCasosDeUso.2.pdf)
