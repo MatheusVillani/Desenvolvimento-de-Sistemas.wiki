@@ -44,3 +44,9 @@ O aluno e o professor precisam se cadastrar para que possam ter acesso a ele, on
 
 
 [DiagramaCasosDeUso (2).pdf](https://github.com/MatheusVillani/Desenvolvimento-de-Sistemas/files/9650372/DiagramaCasosDeUso.2.pdf)
+
+
+### Especificação Caso de Uso
+
+[especificacaocdu.xlsx](https://github.com/MatheusVillani/Desenvolvimento-de-Sistemas/files/9693624/especificacaocdu.xlsx)
+
