@@ -50,3 +50,6 @@ O aluno e o professor precisam se cadastrar para que possam ter acesso a ele, on
 
 [especificacaocdu.xlsx](https://github.com/MatheusVillani/Desenvolvimento-de-Sistemas/files/9693624/especificacaocdu.xlsx)
 
+### Especificação Caso de Uso 2
+
+[especificacaoCDU2.xlsx](https://github.com/MatheusVillani/Desenvolvimento-de-Sistemas/files/9693706/especificacaoCDU2.xlsx)
