@@ -53,3 +53,7 @@ O aluno e o professor precisam se cadastrar para que possam ter acesso a ele, on
 ### Especificação Caso de Uso 2
 
 [especificacaoCDU2.xlsx](https://github.com/MatheusVillani/Desenvolvimento-de-Sistemas/files/9693706/especificacaoCDU2.xlsx)
+
+### Diagrama de Sequência Inicial
+
+
