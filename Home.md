@@ -59,5 +59,5 @@ O aluno e o professor precisam se cadastrar para que possam ter acesso a ele, on
 
 
 
+![DiagramaDeSequencia01](https://user-images.githubusercontent.com/106080390/199110115-a06e8c44-9c72-4a66-8ff4-52c12a7428e3.JPG)
 
-![DiagramaDeSequencia01](https://user-images.githubusercontent.com/106080390/199109939-a2be5525-c2f5-41bf-b1a5-5d41c772f3b9.JPG)
