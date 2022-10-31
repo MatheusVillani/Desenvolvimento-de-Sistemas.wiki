@@ -1,5 +1,5 @@
 
-![atvDS](https://user-images.githubusercontent.com/106080390/199115423-88d31075-e760-4487-842b-449f1e3dfb67.JPG)
+
 ### 1. Problema ou oportunidade percebida;
    O problema percebido foi a falta de comunicação empresarial, tanto entre seus funcionários quanto com os clientes. A falta de comunicação proporciona o não alinhamento da atividade, diminuindo a produtividade, e sem a obtenção do retorno, informando os pontos negativos e positivos do produto (feedback), o que é essencial em uma empresa.
 
@@ -61,6 +61,6 @@ O aluno e o professor precisam se cadastrar para que possam ter acesso a ele, on
 
 
 
-![DiagramaDeSequencia01](https://user-images.githubusercontent.com/106080390/199110115-a06e8c44-9c72-4a66-8ff4-52c12a7428e3.JPG)
 
-![atvDS](https://user-images.githubusercontent.com/106080390/199115462-2e23f99b-1022-4fac-9339-4ab69e0d2fbf.JPG)
+
+
