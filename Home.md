@@ -57,10 +57,12 @@ O aluno e o professor precisam se cadastrar para que possam ter acesso a ele, on
 [especificacaoCDU2.xlsx](https://github.com/MatheusVillani/Desenvolvimento-de-Sistemas/files/9693706/especificacaoCDU2.xlsx)
 
 ### Diagrama de Sequência Inicial
+
 [DiagramadeSequênciaInicial01.pdf](https://github.com/MatheusVillani/Desenvolvimento-de-Sistemas/files/9905011/DiagramadeSequenciaInicial01.pdf)
 
+### Diagrama de Sequência Inicial 2
 
-
+[DiagramadeSequenciaInicial02.pdf](https://github.com/MatheusVillani/Desenvolvimento-de-Sistemas/files/9905212/DiagramadeSequenciaInicial02.pdf)
 
 
 
