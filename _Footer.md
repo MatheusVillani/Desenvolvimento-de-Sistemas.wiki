@@ -6,5 +6,5 @@
 ![DScasosDeUso](https://user-images.githubusercontent.com/106080390/192399598-a3f75445-540f-4272-b917-b90bee1d077f.JPG)
 
 
-![DiagramaDeSequencia01](https://user-images.githubusercontent.com/106080390/199116447-f33487e9-4025-4cde-84e2-6e6ade20b344.JPG)
-![DiagramaDeSequencia02](https://user-images.githubusercontent.com/106080390/199116451-eef8f20b-406c-4758-b4da-504191714aeb.JPG)
+![WhatsApp Image 2022-10-31 at 18 44 37](https://user-images.githubusercontent.com/106080390/199116805-edb90dc8-74ea-4c6c-a50c-59f3ba2f8059.jpeg)
+
