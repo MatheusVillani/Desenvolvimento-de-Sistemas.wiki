@@ -64,5 +64,11 @@ O aluno e o professor precisam se cadastrar para que possam ter acesso a ele, on
 
 [DiagramadeSequenciaInicial02.pdf](https://github.com/MatheusVillani/Desenvolvimento-de-Sistemas/files/9905212/DiagramadeSequenciaInicial02.pdf)
 
+### Diagrama de Sequência Detalhado
+
+[DiagramaSequênciaDetalhado.pdf](https://github.com/MatheusVillani/Desenvolvimento-de-Sistemas/files/10109039/DiagramaSequenciaDetalhado.pdf)
+
+### Diagrama de Classe de Projeto
 
 
+[DiagramadeClassedeProjeto.pdf](https://github.com/MatheusVillani/Desenvolvimento-de-Sistemas/files/10109046/DiagramadeClassedeProjeto.pdf)
